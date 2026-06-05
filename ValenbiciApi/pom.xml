@@ -48,7 +48,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.6.3</version>
                 <configuration>
-                    <mainClass>es.gva.edu.iesjuandegaray.bicis.ValenbisiAPI26T1v2_1</mainClass>
+                    <mainClass>es.gva.edu.iesjuandegaray.bicis</mainClass>
                 </configuration>
             </plugin>
         </plugins>
